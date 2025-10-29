@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+*.onnx
+*.pt
+*.pth
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Camera captures and temp files
+*.jpg
+*.png
+*.mp4
+*.avi
+
+# Local environment
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
